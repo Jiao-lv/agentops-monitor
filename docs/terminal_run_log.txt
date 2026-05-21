@@ -1,0 +1,17 @@
+$ npm install
+added 256 packages, and audited 257 packages in 18s
+
+$ npm run dev
+> agentops-monitor@0.1.0 dev
+> vite --host 0.0.0.0
+
+VITE v5.4.0 ready in 732 ms
+
+  Local:   http://localhost:5173/
+  Network: http://192.168.1.12:5173/
+
+[AgentOps] Dashboard initialized
+[AgentOps] Loaded 4 workflow traces
+[AgentOps] Loaded model evaluation data
+[AgentOps] Loaded prompt version metrics
+[AgentOps] Demo server running successfully

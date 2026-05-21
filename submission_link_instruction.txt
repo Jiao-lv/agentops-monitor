@@ -1,0 +1,12 @@
+第 05 项链接栏建议填写：
+
+1. 如果已上传 GitHub：
+https://github.com/你的GitHub用户名/agentops-monitor
+
+2. 如果使用 Vercel 部署：
+https://agentops-monitor.vercel.app
+
+3. 如果使用 GitHub Pages 部署：
+https://你的GitHub用户名.github.io/agentops-monitor/
+
+注意：当前 ChatGPT 生成的 sandbox 下载链接只能用于下载文件，不是公开互联网链接。正式提交时建议使用 GitHub 仓库链接或 Vercel/GitHub Pages 在线演示链接。

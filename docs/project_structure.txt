@@ -1,0 +1,25 @@
+agentops-monitor/
+├── README.md
+├── package.json
+├── index.html
+├── src/
+│   ├── App.jsx
+│   ├── components/
+│   ├── data/
+│   │   ├── traces.js
+│   │   ├── metrics.js
+│   │   └── promptVersions.js
+│   └── styles/
+├── backend/
+│   ├── main.py
+│   ├── agents/
+│   │   ├── planner_agent.py
+│   │   ├── executor_agent.py
+│   │   ├── reviewer_agent.py
+│   │   └── ops_monitor.py
+│   └── db/
+├── docs/
+│   ├── workflow.md
+│   ├── terminal_run_log.txt
+│   └── screenshots/
+└── screenshots/
